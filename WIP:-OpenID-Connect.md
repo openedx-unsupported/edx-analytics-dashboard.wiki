@@ -1,10 +1,12 @@
 Note: This is a temporary space for these notes. Do not expect them to be here long-term.
 
-LMS
+**LMS**
+
 1. Using the admin portal, create a new _confidential_ OAuth2 client.
 2. Make the newly-created client a *trusted* client.
 
-Insights
+**Insights**
+
 1. Add your OAuth2 client ID and secret to settings.
 2. Ensure that: SOCIAL_AUTH_EDX_OIDC_ID_TOKEN_DECRYPTION_KEY = SOCIAL_AUTH_EDX_OIDC_SECRET
 3. Set SOCIAL_AUTH_EDX_OIDC_URL_ROOT to 'http://127.0.0.1:8000/oauth2'. Remember to use the correct protocol (https, if available) and host/port.
