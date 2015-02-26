@@ -5,12 +5,12 @@ _Note: This is a temporary space for these notes. Do not expect them to be here 
 1. Using the admin portal, create a new _confidential_ OAuth2 client.
 
    In the LMS, go to admin/oauth2/client/add/  and add an entry
-   Sample: 
-   user:123, 
-   name:Insight Auth
-   url: http://insights.example.org
-   redirect uri: http://insights.example.org/complete/edx-oidc/
-   (client id and secret will be auto-generated after you save the object)
+    Sample: 
+    user:123,
+    name:Insight Auth
+    url: http://insights.example.org
+    redirect uri: http://insights.example.org/complete/edx-oidc/
+    (client id and secret will be auto-generated after you save the object)
 
 2. Make the newly-created client a *trusted* client.
 
