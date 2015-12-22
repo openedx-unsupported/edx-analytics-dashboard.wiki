@@ -1,5 +1,7 @@
 _Note: This is a temporary space for these notes. Do not expect them to be here long-term._
 
+See [this pipeline wiki page](https://github.com/edx/edx-analytics-pipeline/wiki/Configuring-Insights-for-Open-ID-Connect-SSO-with-LMS) for more detailed guidelines.
+
 **LMS**
 
 1. Using the admin portal, create a new _confidential_ OAuth2 client.
